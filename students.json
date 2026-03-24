@@ -1,0 +1,30 @@
+[
+  {
+    "id": "U23CR0015",
+    "name": "Iris",
+    "department": "DA",
+    "section": "III BCA",
+    "photo": "Iris.jpeg"
+  },
+  {
+    "id": "U23CR0017",
+    "name": "Kaviyarasan",
+    "department": "DA",
+    "section": "III BCA",
+    "photo": "kaviyarasan.jpeg"
+  },
+  {
+    "id": "U23CR0014",
+    "name": "Hemavathi SK",
+    "department": "DA",
+    "section": "III BCA",
+    "photo": "hemavathi.jpeg"
+  },
+  {
+    "id": "U23CR0016",
+    "name": "Kaviya dharshini.s",
+    "department": "DA",
+    "section": "III BCA",
+    "photo": "kaviya dharshini.jpeg"
+  }
+]

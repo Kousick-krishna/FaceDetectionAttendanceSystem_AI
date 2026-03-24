@@ -1,0 +1,7 @@
+flask
+deepface
+opencv-python
+pandas
+openpyxl
+reportlab
+tf-keras
